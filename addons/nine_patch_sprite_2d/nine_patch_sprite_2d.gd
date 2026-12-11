@@ -172,7 +172,7 @@ func get_patch_margin(margin: Side) -> int:
 
 
 ## Sets the size of the margin on the specified
-## [enum @GlobalScope.Side] to value [code]pixels[/code].
+## [enum @GlobalScope.Side] to [param value] pixels.
 func set_patch_margin(margin: Side, value: int) -> void:
 	match margin:
 		Side.SIDE_LEFT:
@@ -195,6 +195,13 @@ func _notification(what: int) -> void:
 			# Return if there is no texture to draw
 			if texture == null:
 				return
+			
+			# Get scaled RID of this texture if it is of type DPITexture
+			var texture_rid: RID
+			if texture is DPITexture:
+				texture_rid = texture.get_scaled_rid()
+			else:
+				texture_rid = texture.get_rid()
 			
 			# Get the canvas item of this node
 			var canvas_item: RID = get_canvas_item()
@@ -233,7 +240,7 @@ func _notification(what: int) -> void:
 			# Apply transformation to the canvas item and draw a nine patch on it
 			RenderingServer.canvas_item_add_set_transform(canvas_item, trans)
 			RenderingServer.canvas_item_add_nine_patch(canvas_item,
-					to, from, texture.get_rid(), 
+					to, from, texture_rid, 
 					Vector2(float(patch_margin_left), float(patch_margin_top)),
 					Vector2(float(patch_margin_right), float(patch_margin_bottom)),
 					axis_stretch_horizontal, axis_stretch_vertical, draw_center)
