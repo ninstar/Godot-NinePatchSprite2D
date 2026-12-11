@@ -156,7 +156,6 @@ vertical_alignment = 1
 metadata/_edit_lock_ = true
 
 [node name="Stretch" type="Node2D" parent="." unique_id=1986871804]
-texture_filter = 1
 position = Vector2(-352, 60)
 script = ExtResource("1_hdqo7")
 texture = ExtResource("2_ht6g7")
@@ -169,7 +168,6 @@ hframes = 3
 vframes = 3
 
 [node name="Tile" type="Node2D" parent="." unique_id=1754134357]
-texture_filter = 1
 position = Vector2(0, 60)
 script = ExtResource("1_hdqo7")
 texture = ExtResource("2_ht6g7")
@@ -184,7 +182,6 @@ hframes = 3
 vframes = 3
 
 [node name="TileFit" type="Node2D" parent="." unique_id=46094798]
-texture_filter = 1
 position = Vector2(352, 60)
 script = ExtResource("1_hdqo7")
 texture = ExtResource("2_ht6g7")
