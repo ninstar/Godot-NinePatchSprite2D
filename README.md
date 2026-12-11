@@ -6,7 +6,7 @@ A Node2D that displays a texture by keeping its corners intact, but tiling its e
 
 ---
 
-<p align="center"><a href="https://godotengine.org/asset-library/asset/2859"><img src="https://github.com/ninstar/gdProject/raw/refs/heads/main/.github/store.svg" alt="Available on Godot Asset Store"></a></p>
+<p align="center"><a href="https://store.godotengine.org/asset/ninstar/nine-patch-sprite-2d/"><img src="https://github.com/ninstar/gdProject/raw/refs/heads/main/.github/store.svg" alt="Available on Godot Asset Store"></a></p>
 
 > [!TIP]
 > - All relevant information on how to use this add-on is available via <img src="https://github.com/godotengine/godot/raw/master/editor/icons/HelpSearch.svg" width="16px"> **Search Help**.
