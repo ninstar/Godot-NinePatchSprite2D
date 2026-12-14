@@ -7,9 +7,11 @@ class_name NinePatchSprite2D extends Node2D
 ## A Node2D that displays a texture by keeping its corners intact,
 ## but tiling its edges and center.
 ##
-## Also known as 9-slice panels, [b]NinePatchSprite2D[/b] produces
-## clean panels of any size based on a small texture.
-## To do so, it splits the texture in a 3×3 grid.
+## [b]NinePatchSprite2D[/b] combines the functionality of
+## [class NinePatchRect] and [class Sprite2D] into a single [class Node2D].
+## This allows for the creation of panels of any size based on a 3×3 grid from
+## a small texture, while also enabling it to be animated through custom frame
+## coordinates and offsets.
 ## When you scale the node, it tiles the texture's edges horizontally or
 ## vertically, tiles the center on both axes, and leaves the corners unchanged.
 
