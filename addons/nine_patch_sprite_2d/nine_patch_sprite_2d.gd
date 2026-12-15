@@ -4,8 +4,7 @@
 class_name NinePatchSprite2D extends Node2D
 
 
-## A Node2D that displays a texture by keeping its corners intact,
-## but tiling its edges and center.
+## A Node2D that displays a texture as a 9-slice panel that can be animated.
 ##
 ## [b]NinePatchSprite2D[/b] combines the functionality of
 ## [class NinePatchRect] and [class Sprite2D] into a single [class Node2D].
